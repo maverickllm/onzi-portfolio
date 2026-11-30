@@ -3,11 +3,12 @@
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 
+
 const links = [
   { name: "Behance", href: "https://www.behance.net/onzi" },
-  { name: "LinkedIn", href: "https://www.linkedin.com/in/esteban-herrero-onzi" },
+  { name: "LinkedIn", href: "https://www.linkedin.com/in/esteban-herrero-onzi/" },
   { name: "GitHub", href: "https://github.com/maverickllm" },
-  { name: "Email", href: "mailto:tu-email@ejemplo.com" },
+  { name: "Email", href: "mailto:herrero.lucas@proton.me" },
 ];
 
 export default function Footer() {
@@ -31,7 +32,7 @@ export default function Footer() {
 
         {/* 2. CTA de contacto */}
         <motion.a
-          href="mailto:tu-email@ejemplo.com"
+          href="mailto:herrero.lucas@proton.me"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
