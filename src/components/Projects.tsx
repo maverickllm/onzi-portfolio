@@ -12,6 +12,14 @@ const projects = [
     year: "2026",
     link: "https://www.behance.net/gallery/258973379/Courtik-App-Dashboard-de-Gestion-Deportiva?platform=direct", 
   },
+   {
+    title: "Courtik Brand Identity",
+    category: "Branding · Visual Identity",
+    description:
+      "Sistema de identidad visual completo: logo, paleta de colores, tipografía y aplicaciones en contexto real (dashboard, tarjeta, merch, redes sociales).",
+    year: "2026",
+    link: "https://www.behance.net/gallery/259423821/Courtik-Brand-Identity-System?platform=direct",
+  },
 ];
 
 export default function Projects() {
@@ -41,6 +49,8 @@ export default function Projects() {
             <motion.a
               key={index}
               href={project.link}
+              target="_blank"
+              rel="noopener noreferrer"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}

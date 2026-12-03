@@ -8,7 +8,7 @@ const links = [
   { name: "Behance", href: "https://www.behance.net/onzi" },
   { name: "LinkedIn", href: "https://www.linkedin.com/in/esteban-herrero-onzi/" },
   { name: "GitHub", href: "https://github.com/maverickllm" },
-  { name: "Email", href: "mailto:herrero.lucas@proton.me" },
+  { name: "Email", href: "mailto:hola@onzi.dev" },
 ];
 
 export default function Footer() {
@@ -32,7 +32,7 @@ export default function Footer() {
 
         {/* 2. CTA de contacto */}
         <motion.a
-          href="mailto:herrero.lucas@proton.me"
+          href="mailto:hola@onzi.dev"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
